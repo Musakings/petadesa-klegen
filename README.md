@@ -3,8 +3,9 @@
 Website statis sederhana untuk menampilkan informasi visual dan peta wilayah **Desa Klegen** sebagai bagian dari dokumentasi kegiatan KKN.
 
 ## Live Demo
-Website dapat diakses langsung melalui GitHub Pages:
-[https://musakings.github.io/petadesa-klegen/](https://musakings.github.io/petadesa-klegen/)
+Website dapat diakses langsung melalui:
+- **Netlify:** [https://petadesaklegen.netlify.app](https://petadesaklegen.netlify.app)
+- **GitHub Pages:** [https://musakings.github.io/petadesa-klegen/](https://musakings.github.io/petadesa-klegen/)
 
 ## Tampilan & Konten
 Proyek ini dibangun dengan fokus pada tampilan yang ringan dan mudah diakses melalui browser tanpa memerlukan instalasi tambahan:
@@ -19,3 +20,4 @@ petadesa-klegen/
 ├── Desa klegen.png     # Aset gambar peta Desa Klegen
 ├── kkn1.jpg            # Aset foto dokumentasi KKN
 └── README.md           # Dokumentasi repository
+```
